@@ -1,0 +1,7 @@
+#cmpt_dashboard .cmpt-dash-stats{display:flex;gap:8px;margin:0 0 12px}
+#cmpt_dashboard .cmpt-dash-stats div{flex:1;background:#f6f7f7;border:1px solid #dcdcde;border-radius:4px;padding:8px;text-align:center}
+#cmpt_dashboard .cmpt-dash-stats strong{display:block;font-size:20px;line-height:1.2}
+#cmpt_dashboard table{width:100%;border-collapse:collapse}
+#cmpt_dashboard td{padding:5px 4px;border-top:1px solid #f0f0f1;font-size:12px}
+#cmpt_dashboard .cmpt-st{color:#646970}
+#cmpt_dashboard .cmpt-dash-actions{margin-top:12px;display:flex;gap:6px;flex-wrap:wrap}
